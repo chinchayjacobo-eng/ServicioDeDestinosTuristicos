@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nosotros – Killa Tours</title>
+
+  <!-- BOOTSTRAP -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/stilos.css">
+
+</head>
+<body class="bg-dark text-white">
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="https://i.pinimg.com/236x/7a/4b/f0/7a4bf0d4c578b74dad002e074ad9bb72.jpg"
+           height="45" alt="Logo Marcos Travel" class="me-2">
+      <span class="fw-bold">killa Tours</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" onclick="Inicio()">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" onclick="Nosotros()">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" onclick="Destinos()">Destinos</a></li>
+        <li class="nav-item"><a class="nav-link" onclick="Contactanos()">Contacto</a></li>
+        <li class="nav-item"><a class="nav-link" onclick="Herramientas()">Herramientas</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="container">
+    <h1 class="display-6">Nosotros</h1>
+    <p class="lead">Apasionados por llevarte a los mejores destinos de Perú y el mundo.</p>
+  </div>
+</header>
+
+<!-- CONTENIDO -->
+<main class="container my-5">
+  <div class="row g-4">
+
+    <!-- QUIÉNES SOMOS -->
+    <div class="col-12">
+      <div class="card bg-dark border-secondary p-4 text-white">
+        <h2>Quiénes somos</h2>
+        <p>
+          Killa Tours es una agencia de viajes local con años de experiencia organizando
+          experiencias auténticas y memorables. Nos enfocamos en seguridad, buena atención
+          y en mostrar lo mejor de cada región: cultura, naturaleza y sabores.
+        </p>
+        <p>
+          Nuestra misión: <strong>crear viajes responsables y personalizados</strong> que conecten a las personas con los destinos.
+        </p>
+
+        <div class="row mt-3">
+          <div class="col-md-4">
+            <h6>Visión</h6>
+            <p>Ser referente en turismo sostenible en la región norte y sur del país.</p>
+          </div>
+          <div class="col-md-4">
+            <h6>Valores</h6>
+            <ul>
+              <li>Seguridad</li>
+              <li>Transparencia</li>
+              <li>Respeto al patrimonio</li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h6>Ofrecemos</h6>
+            <p>Paquetes, excursiones, reservas y asesoría personalizada.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- EQUIPO -->
+    <div class="col-12">
+      <div class="card bg-dark border-secondary p-4 text-white">
+        <h2 class="text-center">Nuestro equipo</h2>
+
+        <div class="row g-4 team justify-content-center text-center">
+
+          <div class="col-sm-6 col-md-3 d-flex flex-column align-items-center">
+            <img src="https://static.vecteezy.com/system/resources/previews/019/879/186/non_2x/user-icon-on-transparent-background-free-png.png"
+                 class="rounded-circle mb-2"
+                 style="width:120px; height:120px;">
+            <h6 class="mb-0">Cristopher David Feliz Huerta</h6>
+            <small class="text-muted">Fundador / Operaciones</small>
+          </div>
+
+          <div class="col-sm-6 col-md-3 d-flex flex-column align-items-center">
+            <img src="https://static.vecteezy.com/system/resources/previews/019/879/186/non_2x/user-icon-on-transparent-background-free-png.png"
+                 class="rounded-circle mb-2"
+                 style="width:120px; height:120px;">
+            <h6 class="mb-0">Jacobo Chinchay Valerio</h6>
+            <small class="text-muted">Atención al cliente</small>
+          </div>
+
+          <div class="col-sm-6 col-md-3 d-flex flex-column align-items-center">
+            <img src="https://static.vecteezy.com/system/resources/previews/019/879/186/non_2x/user-icon-on-transparent-background-free-png.png"
+                 class="rounded-circle mb-2"
+                 style="width:120px; height:120px;">
+            <h6 class="mb-0">Abel Flores Regalado</h6>
+            <small class="text-muted">Guía turístico</small>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- HORARIOS (SIN SUSCRIPCIÓN) -->
+    <div class="col-md-6">
+      <div class="card bg-dark border-secondary p-3 text-white">
+        <h3>Horarios</h3>
+
+        <p class="mb-1"><strong>Lunes - Viernes:</strong> 09:00 - 19:00</p>
+        <p class="mb-1"><strong>Sábado:</strong> 09:00 - 14:00</p>
+        <p class="mb-3"><strong>Domingo:</strong> Cerrado</p>
+
+      </div>
+    </div>
+
+    <!-- PREGUNTAS FRECUENTES -->
+    <div class="col-12">
+      <div class="card bg-dark border-secondary p-3 text-white">
+
+        <h3>Preguntas frecuentes</h3>
+
+        <div class="accordion" id="faq">
+
+          <div class="accordion-item bg-dark border-secondary">
+            <h2 class="accordion-header" id="q1">
+              <button class="accordion-button collapsed" type="button"
+                      data-bs-toggle="collapse" data-bs-target="#c1">
+                ¿Cómo reservo?
+              </button>
+            </h2>
+            <div id="c1" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                Puedes reservar en nuestra web, por teléfono o escribiéndonos por WhatsApp. Te enviaremos la confirmación por email.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item bg-dark border-secondary">
+            <h2 class="accordion-header" id="q2">
+              <button class="accordion-button collapsed" type="button"
+                      data-bs-toggle="collapse" data-bs-target="#c2">
+                ¿Ofrecen viajes escolares?
+              </button>
+            </h2>
+            <div id="c2" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                Sí, diseñamos paquetes especiales para grupos y escuelas con atención a seguridad y logística.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-black text-white text-center p-3">
+  © 2025 Killa Tours • <a href="privacy.html" class="text-white">Políticas</a>
+</footer>
+
+<!-- BOOTSTRAP JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
+

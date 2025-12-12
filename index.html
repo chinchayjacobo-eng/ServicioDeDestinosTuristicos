@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<title>Killa Tours - Agencia de Viajes</title>
+
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body class="bg-dark text-white">
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+<div class="container">
+
+
+<a class="navbar-brand d-flex align-items-center" href="index.html">
+  <img src="https://i.pinimg.com/236x/7a/4b/f0/7a4bf0d4c578b74dad002e074ad9bb72.jpg"
+       height="45" alt="Logo Marcos Travel" class="me-2">
+  <span class="fw-bold">killa Tours</span>
+</a>
+
+
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item"><a class="nav-link" onclick="Inicio()">Inicio</a></li>
+<li class="nav-item"><a class="nav-link" onclick="Nosotros()">Nosotros</a></li>
+<li class="nav-item"><a class="nav-link" onclick="Destinos()">Destinos</a></li>
+<li class="nav-item"><a class="nav-link" onclick="Contactanos()">Contacto</a></li>
+<li class="nav-item"><a class="nav-link" onclick="Herramientas()">Herramientas</a></li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+<!-- CARRUSEL -->
+<div id="hero" 
+     class="carousel slide"
+     data-bs-ride="carousel"
+     data-bs-interval="4000"
+     style="margin-top:56px;">
+
+<div class="carousel-inner">
+
+<!-- SLIDE 1 -->
+<div class="carousel-item active vh-100">
+<img src="https://picsum.photos/id/1018/1920/1080" 
+     class="d-block w-100 h-100 object-fit-cover">
+
+<div class="carousel-caption text-start">
+<h1 class="display-3 fw-bold">Viaja por el Perú</h1>
+<p>Aventuras inolvidables</p>
+</div>
+</div>
+
+<!-- SLIDE 2 -->
+<div class="carousel-item vh-100">
+<img src="https://picsum.photos/id/1015/1920/1080" 
+     class="d-block w-100 h-100 object-fit-cover">
+
+<div class="carousel-caption text-start">
+<h1 class="display-3 fw-bold">Playas del Norte</h1>
+<p>Máncora - Punta Sal</p>
+</div>
+</div>
+
+<!-- SLIDE 3 -->
+<div class="carousel-item vh-100">
+<img src="https://picsum.photos/id/1025/1920/1080" 
+     class="d-block w-100 h-100 object-fit-cover">
+
+<div class="carousel-caption text-start">
+<h1 class="display-3 fw-bold">Machu Picchu</h1>
+<p>Maravilla del mundo</p>
+</div>
+</div>
+
+</div>
+
+<!-- FLECHAS -->
+<button class="carousel-control-prev"
+        type="button"
+        data-bs-target="#hero"
+        data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next"
+        type="button"
+        data-bs-target="#hero"
+        data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+
+</div>
+
+<!-- DESTINOS -->
+<section class="container my-5">
+
+<h2 class="text-center mb-4">Destinos Populares</h2>
+
+<div class="row">
+
+<div class="col-md-4">
+<div class="card">
+<img src="https://adventur.pe/wp-content/uploads/2025/02/Turismo-en-Cusco.webp"
+     class="card-img-top object-fit-cover"
+     style="height:250px;">
+<div class="card-body">
+<h5 class="card-title">Cusco</h5>
+<p>Visitar Cusco es sumergirse en la historia y cultura del antiguo Imperio Inca, recorriendo una ciudad donde la arquitectura colonial se levanta sobre cimientos ancestrales, sitios emblemáticos como Machu Picchu y la Montaña de Siete Colores.</p>
+<a href="cusco.html" class="btn btn-primary">Ir a Cusco</a>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card">
+<img src="https://consultasenlinea.mincetur.gob.pe/fichaInventario/foto.aspx?cod=540057"
+     class="card-img-top object-fit-cover"
+     style="height:250px;">
+<div class="card-body">
+<h5 class="card-title">Máncora</h5>
+<p>Visitar Máncora es disfrutar del encanto del mar y del sol del norte peruano, recorriendo una playa de aguas cálidas y arenas doradas, rodeada de un ambiente relajado y festivo, ideal para descansar, practicar deportes acuáticos y vivir atardeceres inolvidables.</p>
+<a href="mancora.html" class="btn btn-primary">Ir a Máncora</a>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card">
+<img src="https://elcomercio.pe/resizer/s6J8DRq1ZgogNQDtaa0AMNdDcEw=/1200x675/smart/filters:format(jpeg):quality(75)/arc-anglerfish-arc2-prod-elcomercio.s3.amazonaws.com/public/6AG34MFW65FL5DNLJ2AHK363FY.jpg"
+     class="card-img-top object-fit-cover"
+     style="height:250px;">
+<div class="card-body">
+<h5 class="card-title">Arequipa</h5>
+<p>Visitar Arequipa es conocer la majestuosidad de la Ciudad Blanca, recorriendo calles de sillar histórico, admirando volcanes que rodean su valle y descubriendo una rica gastronomía que hace de este destino una experiencia cultural única del sur del Perú.</p>
+<a href="arequipa.html" class="btn btn-primary">Ir a Arequipa</a>
+</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<footer class="bg-dark text-white text-center p-4">
+© 2025 Killa Tours
+</footer>
+
+<!-- BOOTSTRAP JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

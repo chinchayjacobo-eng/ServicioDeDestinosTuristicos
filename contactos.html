@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto - Killa Tours</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+<div class="container">
+
+<a class="navbar-brand d-flex align-items-center" href="#">
+  <img src="https://i.pinimg.com/236x/7a/4b/f0/7a4bf0d4c578b74dad002e074ad9bb72.jpg"
+       height="45" alt="Logo Killa Tours" class="me-2">
+  <span class="fw-bold">Killa Tours</span>
+</a>
+
+<button class="navbar-toggler"
+ type="button"
+ data-bs-toggle="collapse"
+ data-bs-target="#menu">
+ <span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item"><a class="nav-link" onclick="Inicio()">Inicio</a></li>
+<li class="nav-item"><a class="nav-link" onclick="Nosotros()">Nosotros</a></li>
+<li class="nav-item"><a class="nav-link" onclick="Destinos()">Destinos</a></li>
+<li class="nav-item"><a class="nav-link" onclick="Contactanos()">Contacto</a></li>
+<li class="nav-item"><a class="nav-link active" onclick="Herramientas()">Herramientas</a></li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+<!-- CONTENIDO -->
+<div class="container mt-5 pt-5">
+
+<h2 class="text-center mb-4">
+  Contáctanos
+</h2>
+
+<p class="text-center">
+  Completa el formulario y nos comunicaremos contigo.
+</p>
+
+<div class="row justify-content-center">
+
+<div class="col-md-6">
+
+<form id="formContacto" class="card p-4 shadow">
+
+<div class="mb-3">
+  <label class="form-label">Nombre completo</label>
+  <input type="text"
+         id="nombre"
+         class="form-control"
+         required>
+</div>
+
+<div class="mb-3">
+  <label class="form-label">Correo electrónico</label>
+  <input type="email"
+         id="email"
+         class="form-control"
+         required>
+</div>
+
+<div class="mb-3">
+  <label class="form-label">Teléfono</label>
+  <input type="tel"
+         id="telefono"
+         class="form-control">
+</div>
+
+<div class="mb-3">
+  <label class="form-label">Mensaje</label>
+  <textarea id="mensaje"
+            class="form-control"
+            rows="4"
+            required></textarea>
+</div>
+
+<button type="submit"
+        class="btn btn-primary w-100">
+  Enviar mensaje
+</button>
+
+</form>
+
+<!-- ALERTA -->
+<div class="alert alert-success mt-4 d-none"
+     id="alerta">
+</div>
+
+</div>
+</div>
+
+</div>
+
+<footer class="bg-dark text-light text-center py-3 mt-5">
+  © 2025 Killa Tours
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JAVASCRIPT DOM -->
+<script src="js/contacto.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
